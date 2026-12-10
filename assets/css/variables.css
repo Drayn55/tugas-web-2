@@ -1,0 +1,27 @@
+/* ==========================================================================
+   1. DESIGN TOKENS (Variabel Warna, Font, & Ukuran)
+   Ubah nilai di sini untuk mengganti tema seluruh aplikasi dengan aman.
+   ========================================================================== */
+:root {
+  /* Warna Dasar */
+  --bg: #F8FAFC;
+  --card: #FFFFFF;
+  --line: #E2E8F0;
+  --ink: #0F172A;
+  --muted: #64748B;
+
+  /* Warna Aksen & Status */
+  --accent: #2563EB;
+  --accent-bg: #EFF6FF;
+  --ok: #15803D;
+  --ok-bg: #F0FDF4;
+  --warn: #B45309;
+  --warn-bg: #FFFBEB;
+  --bad: #B91C1C;
+  --bad-bg: #FEF2F2;
+
+  /* Ukuran & Bentuk */
+  --radius: 12px;
+  --sidebar-width: 232px;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
