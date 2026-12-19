@@ -1,6 +1,9 @@
 <?php
 require_once 'includes/helpers.php';
 require_once 'includes/components.php';
+require_once 'includes/auth.php';
+
+requireLogin();
 
 $pageTitle  = 'Komponen UI';
 $activeMenu = 'komponen';

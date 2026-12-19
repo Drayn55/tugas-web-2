@@ -13,13 +13,26 @@ $menus = [
         'href'  => 'blank.php',
         'icon'  => '<path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9zM14 3v6h6M8 13h8M8 17h5"/>',
     ],
+    [
+        'key'   => 'halaman-baru',
+        'label' => 'Halaman Baru',
+        'href'  => 'halaman-baru.php',
+        'icon'  => '<path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9zM14 3v6h6M8 13h8M8 17h5"/>',
+    ],
+    [
+        'key'   => 'data-mata-kuliah',
+        'label' => 'Data Mata Kuliah',
+        'href'  => 'data-mata-kuliah.php',
+        'icon'  => '<path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9zM14 3v6h6M8 13h8M8 17h5"/>',
+    ],
 ];
 
 $activeMenu = $activeMenu ?? '';
 $appName    = $appName ?? 'STARKIT';
 $appSub     = $appSub ?? 'Starter Native PHP';
-$userName   = $userName ?? 'Developer';
-$userHandle = $userHandle ?? '@user';
+$adminData  = function_exists('currentAdmin') ? currentAdmin() : [];
+$userName   = $userName ?? ($adminData['nama_lengkap'] ?? 'Developer');
+$userHandle = $userHandle ?? ('@' . ($adminData['username'] ?? 'user'));
 ?>
 <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
 
@@ -46,5 +59,6 @@ $userHandle = $userHandle ?? '@user';
     <div class="sidebar-user">
         <b><?= e($userName) ?></b>
         <span><?= e($userHandle) ?></span>
+        <a href="logout.php" class="btn btn-sm btn-danger" style="margin-top: 10px; width: 100%; text-align: center; display: block;">Logout</a>
     </div>
 </aside>
